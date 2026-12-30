@@ -52,7 +52,7 @@ const register = async (data) => {
         name,
         email: normalizedEmail,
         password: hashedPassword,
-        role: "administrator",
+        role: "editor",
         sector,
         active: true
     });
